@@ -5,6 +5,7 @@ description: >-
   create, refactor. Use for "/harness:ai-context",
   "check my AGENTS.md", "create AI context file". Do NOT use for SKILL.md
   (authoring:skill-check) or *.sh (authoring:sh-check).
+disable-model-invocation: true
 license: MIT
 allowed-tools: Read, Glob, Grep, Write, Edit, Bash
 metadata:

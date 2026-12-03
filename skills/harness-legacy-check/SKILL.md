@@ -5,6 +5,7 @@ description: >-
   MCP)를 읽기 전용으로 감사해 리포트를 저장한다. Use when the user runs
   /harness:harness-legacy-check, "하네스 감사해줘", "harness check 해줘", or
   before running harness:harness-refactor.
+disable-model-invocation: true
 license: MIT
 metadata:
   model_recommendation:

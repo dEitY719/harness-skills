@@ -5,6 +5,7 @@ description: >-
   (README.md + PROMPT.md) under docs/built-in-skills/. Use for
   "/harness:dissect-builtin <skill-name>", "내장 스킬 분석", "스킬 해부", or any
   request to study or document a built-in skill.
+disable-model-invocation: true
 license: MIT
 metadata:
   model_recommendation:

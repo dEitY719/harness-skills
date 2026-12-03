@@ -5,6 +5,7 @@ description: >-
   cached SKILL.md files, then update the plugins index. Use for
   /harness:plugin-guide <plugin-name>, "플러그인 가이드 만들어줘",
   "플러그인 문서화해줘". Does NOT install plugins and does NOT commit.
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Grep, Write, Edit
 metadata:
