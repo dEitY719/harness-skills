@@ -5,6 +5,7 @@ description: >-
   생성하고 실행한다. Use when the user runs /harness:harness-refactor,
   "하네스 리팩토링해줘", "하네스 정리해줘", or after reviewing a
   harness-legacy-check report to apply its findings.
+disable-model-invocation: true
 license: MIT
 metadata:
   model_recommendation:
